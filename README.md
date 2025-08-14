@@ -349,3 +349,5 @@ interface DataChangeInfo {
 - `fullscreen`: 全屏
 - `search`: 搜索
 - `closeBottom`: 关闭底部工具栏的按钮
+
+aaaa
